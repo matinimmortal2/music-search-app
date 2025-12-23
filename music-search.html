@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جستجوی موسیقی</title>
+    <link rel="stylesheet" href="music-style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 جستجوی موسیقی</h1>
+            <p>نام آهنگ، هنرمند یا آلبوم مورد نظر خود را جستجو کنید</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="musicInput" 
+                    placeholder="نام آهنگ، هنرمند یا آلبوم را وارد کنید..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">جستجو</button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>در حال جستجو...</p>
+        </div>
+
+        <div id="musicResults" class="music-results"></div>
+    </div>
+
+    <script src="music-api.js"></script>
+</body>
+</html>
+
